@@ -1,0 +1,1 @@
+[Design Thinking vs Lean Startup](https://www.slideshare.net/Managewell/design-thinking-vs-lean-startup-friends-or-foes)
