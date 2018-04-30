@@ -81,8 +81,10 @@ At this point the prioritization is very easy indeed. No one disputes that the d
 ### Takeaways
 **1. Stop investing in bad ideas**
 This example illustrates how risky it is to bet on a high-effort features based on gut-feelings, opinions, themes, market trends, etc. Most ideas are more like the chatbot than they are like the dashboard — they underdeliver on impact and cost much more than we think. The only real way to find winning ideas is to put them to the test and reduce the level of uncertainty.
+
 **2. Worry about outcomes, not output**
 This may seem like a laborious and slow way to build products, but it’s actually much more efficient than the alternatives. Not only does confidence testing eliminate most of the wasted effort spent on bad ideas, it also focuses the team on short and tangible learning milestones with immediate measurable results, which improves focus and velocity. Through the process we learn a lot about the product, users, market, and end up with better end-product that has already been tested by users. We are therefore rarely surprised at launch day and need to make far fewer fixes post-launch.
+
 **3. Let a thousand flowers bloom**
 In reality we often need to choose not between two ideas, but between dozens. By limiting the effort we put into each idea based on our level of confidence in it, we allow ourselves to test many ideas in parallel, avoiding the pitfalls of traditional big-bet development— see my post on GIST planning for more on this.
 In this example the team is testing 4 ideas in parallel by running several step-projects, each incrementally building a bigger version of the idea and testing it for higher confidence.
